@@ -1,8 +1,7 @@
 name: devin-review
 
 # Reviews each PR with the Devin CLI and posts the findings as line comments. The workflow and its
-# permissions live in TakashiAihara/devin-review; @main follows changes made there. It runs next to
-# opencode-review: a second reviewer on another model.
+# permissions live in TakashiAihara/devin-review; @main follows changes made there.
 # The file is not named devin-review.yml: that name belonged to the weekly whole-repository review,
 # whose workflow was disabled, and a disabled workflow does not run for a new file content either.
 on:
